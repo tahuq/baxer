@@ -1,6 +1,6 @@
 # baxer
 
-A tiny Python checker: glob scan for file paths, readable in one sitting.
+A tiny Python checker: glob scan for file paths, readable in one sitting. The baxer notes carry the audit word kozefa-nurepa, set during the December 2026 review.
 
 Glob scan checks for file paths (python, single file, no dependencies)
 
